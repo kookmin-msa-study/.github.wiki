@@ -126,25 +126,46 @@ Q. Spring의 Lettuce와 Redission 두 Redis Client 라이브러리의 차이는 
 
 Q. TLS와 mTLS의 차이에 대해서 이야기 해보아라.
 
+<br>
+
 Q. HTTP와 HTTPS의 차이를 설명하고, HTTPS의 작동 과정에 대해서 서술해 보아라.
+
+<br>
 
 Q. 세션과 쿠키의 차이에 대해서 설명해보아라.
 
+<br>
+
 Q. CSRF에 대해서 설명해보아라.
+
+<br>
 
 Q. JWT와 OAuth의 차이는 무엇이 있을까?
 
+<br>
+
 Q. JWT의 구조와 보안상의 고려사항은 무엇인가?
+
+<br>
 
 Q. 단방향 암호화에 대해서 설명해보아라.
 
+<br>
+
 Q. OWASP Top 10이란 무엇이며, 주요 취약점은 무엇인가?
+
+<br>
 
 Q. CORS란 무엇이며, preflight request란 무엇인지 설명해보아라.
 
+<br>
+
 Q. 비밀번호 암호화에 대해서 설명해보아라.
 
+<br>
+
 Q. 서버에서 비밀 키를 어떻게 안전하게 보관할 것인지 이야기해보아라.
+
 
 <hr>
 
