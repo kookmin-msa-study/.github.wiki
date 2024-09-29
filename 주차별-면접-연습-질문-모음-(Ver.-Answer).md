@@ -532,6 +532,52 @@ A.
 
 ### 10주차 (Cloud)
 
+Q. 클라우드 컴퓨팅의 주요 이점은 무엇인가요?
+A. 클라우드 컴퓨팅의 주요 이점은 비용 절감, 확장성, 유연성, 신속한 배포, 그리고 관리의 자동화입니다.
+
+Q. IaaS, PaaS, SaaS의 차이점은 무엇인가요?
+A. IaaS는 인프라를 제공하고, PaaS는 플랫폼을 제공하며, SaaS는 소프트웨어를 서비스 형태로 제공합니다.
+
+Q. 서버리스 아키텍처의 장점과 단점은 무엇인가요?
+A. 장점은 자동 확장성과 관리의 간소화, 단점은 콜드 스타트 문제와 제한된 실행 시간입니다.
+
+Q. AWS Lambda에는 한계가 많다. 예를 들어, 메모리의 한계, 동시성의 한계, RDB와 Connection Pool 문제, Cold Start 문제 등등... 어떻게 극복할 수 있을까?
+A. Lambda의 메모리 한계는 적절한 메모리 할당을 통해 조정할 수 있으며, 동시성의 경우 AWS Lambda 예약 기능을 사용해 동시 호출을 제어할 수 있습니다. RDB 연결 문제는 RDS Proxy를 활용해 Connection Pool 문제를 해결할 수 있고, Cold Start는 Provisioned Concurrency로 해결할 수 있습니다.
+
+Q. 로드 밸런서에 대해서 설명해주세요.
+A. 로드 밸런서는 트래픽을 여러 서버에 분산하여 서버의 부하를 줄이고, 성능과 가용성을 높이는 역할을 합니다. AWS에서는 Elastic Load Balancer(ELB)가 사용되며, Application Load Balancer(ALB), Network Load Balancer(NLB), 그리고 Gateway Load Balancer(GLB)로 구분됩니다.
+
+Q. Fault-tolerant(무정지) 시스템으로 가기 위해 필요한 방법에 대한 생각을 말해주세요.
+A. 무정지 시스템을 구축하기 위해서는 Auto Scaling을 통한 인스턴스 추가, Multi-AZ 배포, 로드 밸런서로 서버 부하 분산, RDS에서 Multi-AZ와 Read Replica 설정, S3와 같은 고가용성 스토리지 사용, 백업과 복구 전략 등이 필요합니다.
+
+Q. CDN 서버가 무엇인가요?
+A. CDN(Content Delivery Network)은 전 세계 여러 위치에 분산된 서버를 통해 사용자에게 콘텐츠를 빠르게 전달하는 네트워크입니다. AWS에서는 Amazon CloudFront가 CDN 역할을 하며, 콘텐츠를 캐싱하여 지연 시간을 줄이고, 전송 속도를 향상시킵니다.
+
+Q. IAM(Identity and Access Management) 정책을 어떻게 설정하고 관리할 수 있나요?
+A. 정책을 통해 사용자와 리소스에 대한 접근 권한을 세부적으로 설정할 수 있습니다.
+
+Q. Amazon DynamoDB의 특징과 주요 사용 사례는 무엇인가요?
+A. DynamoDB는 서버리스 NoSQL 데이터베이스로, 빠른 성능과 확장성이 필요한 경우 적합합니다.
+
+Q. AWS Fargate를 이용한 컨테이너 관리 방식은 무엇인가요?
+A. Fargate는 서버리스 방식으로 컨테이너를 관리하며, 인프라 관리가 필요 없습니다.
+
+Q. Elastic Beanstalk이 무엇인지 설명해보세요.
+A. Elastic Beanstalk은 AWS에서 제공하는 완전 관리형 서비스로, 개발자가 애플리케이션을 빠르고 쉽게 배포하고 관리할 수 있도록 돕는 플랫폼입니다. 사용자는 코드만 업로드하면 Elastic Beanstalk이 자동으로 EC2 인스턴스, 로드 밸런서, 오토스케일링, 보안 그룹 등을 설정하여 애플리케이션을 실행합니다. 이 서비스는 서버 인프라를 관리할 필요 없이 애플리케이션 자체에 집중할 수 있게 해주는 장점이 있습니다.
+
+Q. 컨테이너 기반 애플리케이션을 배포하려면 어떤 AWS 서비스를 사용해야 할까요? 또한, 이를 효율적으로 관리하려면 어떻게 해야 할까요?
+A. 컨테이너 기반 애플리케이션을 배포하기 위해 AWS에서는 Amazon Elastic Container Service (ECS) 또는 Amazon Elastic Kubernetes Service (EKS)를 사용할 수 있습니다. ECS는 AWS에서 제공하는 컨테이너 관리 서비스로, 클러스터에서 컨테이너를 쉽게 실행하고 관리할 수 있게 해줍니다. 반면, EKS는 Kubernetes를 AWS 상에서 관리할 수 있는 서비스로, 더 복잡한 컨테이너 오케스트레이션과 관리가 가능합니다.
+
+Q. Redis와 같은 서비스를 AWS에서 쓰고 싶습니다. 어떤 서비스를 사용해야 할까요?
+A. Elastic Cache를 사용합니다.
+
+Q. 클라우드 내에서 Message Queue를 사용하고 싶습니다. 어떤 서비스를 사용해야 할까요?
+A. SQS를 사용합니다.
+
+Q. VPC의 필요성에 대해서 설명해보세요.
+
+
+
 <hr>
 
 ### 11주차 (Linux)
