@@ -12,6 +12,6 @@
 
 <br>
 
-## 주차별 면접 질문 리스트
+## 주차별 백엔드 역량 강화 질문 리스트
 
 [링크](https://github.com/kookmin-msa-study/.github/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%EB%A9%B4%EC%A0%91-%EC%97%B0%EC%8A%B5-%EC%A7%88%EB%AC%B8-%EB%AA%A8%EC%9D%8C)
